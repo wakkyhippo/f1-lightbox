@@ -114,6 +114,12 @@ python -m esptool --chip esp32c3 write_flash 0x0 f1-lightbox-full.bin
 3. A setup page opens. Choose your home Wi-Fi and enter its password. It must be a **2.4 GHz** network.
 4. Go back to your home Wi-Fi and open **http://f1light.local**.
 
+Setting it up for someone else? Send them this picture. Click it to see it full size.
+
+<p align="center">
+  <a href="images/setup-guide.png"><img src="images/setup-guide.png" alt="Picture guide in five steps: plug the lamp in, join the Wi-Fi network F1-Lightbox-Setup, choose your home Wi-Fi and enter its password, wait until the purple light stops, then open http://f1light.local" width="380"></a>
+</p>
+
 Then, on the lamp's page, open **Settings** and:
 
 - Set the number of LEDs in each section. If red shows as green, change **Colour order**.
