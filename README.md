@@ -136,12 +136,37 @@ Then, on the lamp's page, open **Settings** and:
 | Feature | What it does |
 |---|---|
 | **Try it out** | Shows any flag on the lamp, or replays the last session in about a minute |
-| **TV delay** | Holds the lights back, because TV and streams run behind. **Match my TV** measures the delay for you |
+| **TV delay** | Holds the lights back, because TV and streams run behind. **Match my TV** [measures the delay for you](#match-my-tv) |
 | **Effects** | Choose a look for each situation and save up to four sets. **Calm** and **Flashy** are ready made |
 | **Shuffle** | Plays a different "No race" look every hour or every day |
 | **Night mode** | Dims the lamp or turns it off between two times |
 | **Special days** | Throws a light party with your own message, such as on a birthday |
 | **Giving it away** | Saves a message and a light show for the first time the lamp joins its new home's Wi-Fi |
+
+### Match my TV
+
+**What it does:** the lamp gets each flag straight from F1, often before your TV or stream shows it. That can spoil
+the surprise. **Match my TV** measures how far your TV is behind, then makes the lamp wait that long every time.
+
+**When to press it:** during a live session, while you are watching. You need a flag to measure with, so the start of a
+race is a good moment.
+
+1. Open the lamp's page, press **Match my TV** and keep the page open.
+2. Watch your TV. When a flag comes out, a button for it appears on the page, usually before your TV shows it.
+3. **Don't press it yet.** Wait until you see that same flag on your TV, then press the button straight away.
+4. The page says how many seconds the lamp will now wait. That's it, the lamp remembers it.
+
+For example, if your TV shows a yellow flag 30 seconds after the button appears, the lamp waits 30 seconds from then on.
+
+| Question | Answer |
+|---|---|
+| Can I try it first? | Yes. Press **Match my TV**, then **Practise**. It uses a pretend TV and doesn't change the lamp |
+| Why is there no button? | No flag has come out in the last 3 minutes, or there is no live session. Keep the page open and wait |
+| There are several buttons | Press only the one for the flag you are seeing right now |
+| I pressed at the wrong moment | Do it again with the next flag. The new time replaces the old one |
+| When do I do it again? | When you change TV, app or streaming service, or when the lights and the screen drift apart |
+| Can I set it by hand? | Yes. Press **+** if the lamp changes too early, or **&minus;** if it changes too late |
+| How long can the delay be? | Up to 3 minutes. The lamp can't follow a recording that you watch later |
 
 ## Updates
 
@@ -162,7 +187,7 @@ An automatic update runs whatever is published here. To stay on one version, lea
 | You forgot the PIN or changed router | Hold **BOOT** for 5 seconds while the lamp is on. This erases the Wi-Fi details and the PIN |
 | The page says **Cannot reach F1** | Check your internet connection |
 | The page says **Refused by F1** | F1 has closed its public feed, so the firmware needs an update |
-| The lights change before your TV does | Use **Match my TV** |
+| The lights change before your TV does | Use [Match my TV](#match-my-tv) during a live session |
 
 Still stuck? [Open an issue](https://github.com/wakkyhippo/f1-lightbox/issues) and include the version number from Settings.
 
